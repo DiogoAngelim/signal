@@ -26,6 +26,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+import utils.transport
+import utils.session
 SOURCE_SHA256 = "b531544f6c072d22f232d91e20ffcaca265acf224e02687502a40e6d56135682"
 SOURCE_MD5 = "6ab28ff0989ed8b8647f530e2e86452f"
 TOTAL = 687029
